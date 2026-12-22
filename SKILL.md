@@ -1,5 +1,5 @@
 ---
-name: deai-zh
+name: zhuque-humanizer
 description: 中文去 AI 味，改稿、只标问题、按题目或要点起草三用，写完对照材料自查一遍，不编造事实和个人经历。ALWAYS invoke when the user wants Chinese text to stop sounding like AI - "去AI味"、"去 AI 味"、"说人话"、"太像AI写的"、"AI味太重"、"改自然点"、"机器味"、"润色得像人写的"、"降AI率"、"过朱雀"、"朱雀测一下"、"humanize 中文"，或要求写公众号、小红书、评论、文案时强调别有 AI 味。只丢来一段中文加一句"改改，太AI了"也要触发。Do NOT use for 英文文本、项目 README、翻译、压缩摘要、缩短或讲通俗 Claude 自己刚才的回复。
 ---
 

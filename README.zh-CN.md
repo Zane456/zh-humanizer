@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# deai-zh
+# zhuque-humanizer
 
-<img src="docs/hero-zh.png" alt="deai-zh：中文去 AI 味，改稿前后的朱雀检测结果" width="640" />
+<img src="docs/hero-zh.png" alt="zhuque-humanizer：中文去 AI 味，改稿前后的朱雀检测结果" width="640" />
 
 **让 Claude 写的中文读起来像人写的，并用腾讯朱雀实测。**
 
@@ -68,7 +68,7 @@ Claude ❯ 冬天手机在外头冻关机了，回家别急着插充电器。机
 ## 仓库结构
 
 ```text
-deai-zh/
+zhuque-humanizer/
 ├── SKILL.md                 # Claude 读的主文件，写明怎么改、怎么写、怎么测
 ├── references/
 │   └── patterns.md          # 常见 AI 套路，附改法和不该误伤的写法
@@ -90,7 +90,7 @@ deai-zh/
 ## 安装
 
 ```bash
-git clone https://github.com/Zane456/deai-zh ~/.claude/skills/deai-zh
+git clone https://github.com/Zane456/zhuque-humanizer ~/.claude/skills/zhuque-humanizer
 ```
 
 新开一个 Claude Code 会话，说“这段 AI 味太重，帮我改”就能用。

@@ -2,9 +2,9 @@ English | [简体中文](README.zh-CN.md)
 
 <div align="center">
 
-# deai-zh
+# zhuque-humanizer
 
-<img src="docs/hero-en.png" alt="deai-zh: Chinese text before and after rewriting, scored by the Tencent Zhuque AI detector" width="640" />
+<img src="docs/hero-en.png" alt="zhuque-humanizer: Chinese text before and after rewriting, scored by the Tencent Zhuque AI detector" width="640" />
 
 **Make Claude's Chinese read like a person wrote it, and check the result with a real detector.**
 
@@ -70,7 +70,7 @@ The original left the charging advice as tip number three. The rewrite opens wit
 ## Repository Structure
 
 ```text
-deai-zh/
+zhuque-humanizer/
 ├── SKILL.md                 # what Claude reads: how to edit, draft and test
 ├── references/
 │   └── patterns.md          # common AI habits in Chinese, fixes, and what to leave alone
@@ -92,7 +92,7 @@ deai-zh/
 ## Install
 
 ```bash
-git clone https://github.com/Zane456/deai-zh ~/.claude/skills/deai-zh
+git clone https://github.com/Zane456/zhuque-humanizer ~/.claude/skills/zhuque-humanizer
 ```
 
 Open a new Claude Code session and say "这段 AI 味太重，帮我改".
